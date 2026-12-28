@@ -10,10 +10,9 @@ spec:
     targetRevision: feat/gitops
     path: declarative_approach/online_shop
   destination:
-    server: http://172.31.87.228:33893   # Replace with your Cluster Url, To get run: `argocd cluster list`
+    server: https://kubernetes.default.svc   # Replace with your Cluster Url, To get run: `argocd cluster list`
     namespace: default
   syncPolicy:
     automated:
       prune: true
       selfHeal: true
-    
